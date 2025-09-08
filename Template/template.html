@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Email Template</title>
+
+  <!-- style -->
+
+  <style>
+    body {
+      padding: 0;
+      margin: 0;
+      outline: 0;
+      box-sizing: border-box;
+      background-color: #f9f9f9;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    p,
+    a,
+    span,
+    img,
+    ul,
+    ol,
+    li,
+    input,
+    form {
+      margin: 0px;
+      padding: 0px;
+      border: 0;
+    }
+
+    ul,
+    li {
+      list-style-type: none;
+    }
+
+    .email-container {
+      max-width: 680px;
+      margin: 30px auto;
+      background-color: #fff;
+      border-radius: 8px;
+      box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.5);
+      overflow: hidden;
+
+    }
+
+    /* header */
+
+    .email-header {
+
+      background: #2f67f6;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* header logo */
+
+
+    .email-header .logo {
+      width: 160px;
+      padding-left: 30px;
+    }
+
+    .email-header .logo a {
+      text-decoration: none;
+      color: #fff;
+      font-size: 25px;
+      font-weight: 700;
+
+    }
+
+    /* header menu */
+
+    .email-header .menu {
+      width: 480px;
+
+    }
+
+    .email-header .menu ul li {
+      float: left;
+      padding: 0px 20px;
+    }
+
+    .email-header .menu ul li:first-child {
+      padding-left: 0px;
+    }
+
+    .email-header .menu ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-size: 19px;
+      font-weight: 500;
+      transition: all 0.3s ease;
+    }
+
+
+    .email-header .menu ul li a.active,
+    .email-header .menu ul li a:hover {
+      color: #555;
+    }
+
+
+
+    /* main body */
+
+
+    .email-body {
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    .email-body h1 {
+      color: #555;
+      font-size: 35px;
+      font-weight: 700;
+      padding-bottom: 20px;
+    }
+
+    .email-body p {
+      color: #555;
+      font-size: 17px;
+      font-weight: 500;
+      line-height: 1.6;
+      padding-bottom: 5px;
+    }
+
+
+    .email-body a.confirm-btn {
+      background: #2f67f6;
+      padding: 15px 23px;
+      border-radius: 3px;
+      color: #fff;
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: 600;
+      display: inline-block;
+      margin: 25px 0px 35px;
+    }
+
+
+    .email-body a.verify-link {
+      font-size: 17px;
+      font-weight: 600;
+      color: #2f67f6;
+    }
+
+
+    .email-body h2 {
+      font-size: 28px;
+      color: #555;
+      font-weight: 700;
+      padding: 40px 0px 10px;
+    }
+
+    .email-body p a.feedback {
+      color: #2f67f6;
+      font-weight: 500;
+
+    }
+
+
+
+    /* footer */
+
+    .email-footer {
+      background: #f7f2f2;
+      text-align: center;
+      padding-top: 20px;
+      padding-bottom: 30px;
+    }
+
+    .email-footer p {
+
+      color: #555;
+      font-size: 17px;
+      font-weight: 500;
+    }
+
+    .email-footer p a {
+      color: #2f67f6;
+    }
+
+    .email-footer p a.footer-logo {
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+
+
+
+    /* responsive */
+
+    /* For extra small devices */
+
+
+    @media (min-width: 320px) and (max-width: 575.98px) {
+
+      .email-container {
+        max-width: 290px;
+
+      }
+
+      .email-header {
+        padding: 15px 5px;
+      }
+
+      .email-header .logo {
+        width: 60px;
+        padding-left: 0px;
+      }
+
+      .email-header .logo a {
+        text-decoration: none;
+        color: #fff;
+        font-size: 15px;
+        font-weight: 700;
+      }
+
+      .email-header .menu {
+        width: 210px;
+      }
+
+      .email-header .menu ul li {
+        float: left;
+        padding: 0px 4px;
+      }
+
+      .email-header .menu ul li:first-child {
+        padding-left: 0px;
+      }
+
+      .email-header .menu ul li a {
+
+        font-size: 13px;
+
+      }
+
+
+      .email-body {
+        padding: 15px 10px;
+      }
+
+      .email-body h1 {
+        font-size: 23px;
+        padding-top: 15px;
+        padding-bottom: 15px;
+      }
+
+      .email-body p {
+
+        font-size: 14px;
+        line-height: 1.6;
+
+      }
+
+      .email-body a.confirm-btn {
+        font-size: 14px;
+        margin: 20px 0px 30px;
+      }
+
+      .email-body a.verify-link {
+        font-size: 14px;
+      }
+
+      .email-body h2 {
+        font-size: 21px;
+        padding-top: 30px;
+        padding-bottom: 5px;
+      }
+
+      .email-footer {
+        padding-top: 10px;
+        padding-bottom: 20px;
+      }
+
+      .email-footer p {
+        font-size: 14px;
+      }
+
+
+    }
+
+
+/* For small devices  */
+
+
+    @media (min-width: 576px) and (max-width: 767.98px) {
+
+      .email-container {
+        max-width: 530px;
+
+      }
+
+
+      .email-header .logo {
+        width: 130px;
+        padding-left: 10px;
+      }
+
+      .email-header .logo a {
+
+        font-size: 22px;
+
+      }
+
+
+
+      .email-header .menu ul li {
+        padding: 0px 13px;
+      }
+
+      .email-header .menu ul li:first-child {
+        padding-left: 15px;
+      }
+
+      .email-header .menu ul li a {
+
+        font-size: 17px;
+
+      }
+
+      .email-body h1 {
+
+        font-size: 35px;
+
+      }
+
+      
+
+    }
+
+    /* For medium devices  */
+
+
+    @media (min-width: 768px) and (max-width: 991.98px) {}
+
+
+/* For large devices  */
+
+
+    @media (min-width: 992px) and (max-width: 1199.98px) {}
+
+
+/* For extra large devices  */
+
+
+    @media (min-width: 1200px) and (max-width: 1399.98px) {}
+
+
+/* For extra extra large devices  */
+
+    @media (min-width: 1400px) {}
+
+    
+  </style>
+
+
+</head>
+
+<body>
+  <div class="email-container">
+
+    <!-- header -->
+
+    <header>
+
+      <div class="email-header">
+        <div class="logo">
+          <a href="#">FALCON</a>
+        </div>
+        <div class="menu">
+          <ul>
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Gallery</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+
+    </header>
+
+
+    <!-- main body -->
+
+    <main>
+
+      <div class="email-body">
+        <h1>Please confirm your email</h1>
+
+        <p>Yes, we know.</p>
+        <p> Please validate your email address in order to get started using (Product).</p>
+
+        <a href="#" class="confirm-btn">Confirm Your Email</a>
+
+        <p>Or verify using this link:</p>
+
+        <a href="#" class="verify-link">https://www.htmlemailtemplates.net/free-html-emails-for-startups</a>
+
+        <h2>Need Help?</h2>
+        <p>Please send and feedback or bug info</p>
+        <p>to <a href="#" class="feedback">info@example.com</a></p>
+      </div>
+
+    </main>
+
+
+
+    <!-- footer -->
+
+
+    <footer>
+
+      <div class="email-footer">
+        <p>&copy; Copyright all rights reserved to <a href="#" class="footer-logo">FALCON</a>.</p>
+        <p><a href="#">Unsubscribe</a> from our emails.</p>
+      </div>
+
+    </footer>
+
+  </div>
+</body>
+
+</html>
